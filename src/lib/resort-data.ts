@@ -146,7 +146,7 @@ export const deluxeUnits = [
 ];
 export const venues = [
   {
-    name: "Vila's Vojan",
+    name: "Vila's Rasana Bilas",
     subtitle: "Multicuisine Restaurant",
     image: dining,
     description:
@@ -167,20 +167,20 @@ export const venues = [
 export const gallery = [
   { image: building, title: "Vila's Club Resort", category: "Resort" },
   { image: pool, title: "Swimming pool & waterside", category: "Resort" },
-  { image: reception, title: "Reception & Vojan Restaurant", category: "Resort" },
+  { image: reception, title: "Reception & Rasana Bilas Restaurant", category: "Resort" },
   { image: galleryResort, title: "We love Vila's Club Resort", category: "Resort" },
   { image: galleryOffice, title: "Reception view", category: "Resort" },
   { image: galleryPoolA, title: "Swimming pool drone view", category: "Resort" },
   { image: galleryPoolB, title: "Resort waterside view", category: "Resort" },
-  { image: galleryVojan, title: "Vojan restaurant view", category: "Dining" },
+  { image: galleryVojan, title: "Rasana Bilas restaurant view", category: "Dining" },
   { image: cafeSide, title: "Vasantori side view", category: "Dining" },
   { image: cafeZone, title: "Couple cafe zone", category: "Dining" },
   { image: restaurantInterior, title: "Multicuisine restaurant area", category: "Dining" },
-  { image: restaurantDecor, title: "Vojan new decor", category: "Dining" },
+  { image: restaurantDecor, title: "Rasana Bilas new decor", category: "Dining" },
   { image: corporateHall, title: "Corporate meeting hall", category: "Events" },
   { image: corporateMilan, title: "Murshidabad Milan 2025", category: "Events" },
   ...rooms.map((r) => ({ image: r.image, title: r.name, category: "Rooms" })),
-  { image: dining, title: "Vila's Vojan", category: "Dining" },
+  { image: dining, title: "Vila's Rasana Bilas", category: "Dining" },
   { image: cafe, title: "Vintage Cafe", category: "Dining" },
   { image: garden, title: "Cafe garden area", category: "Dining" },
   { image: vasantori, title: "Vasantori", category: "Dining" },
