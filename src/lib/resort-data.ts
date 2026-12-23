@@ -77,7 +77,6 @@ export const navigation = [
 ] as const;
 export type Room = {
   name: string;
-  numbers: string;
   image: string;
   single?: string;
   double: string;
@@ -88,7 +87,6 @@ export type Room = {
 export const rooms: Room[] = [
   {
     name: "Standard Room",
-    numbers: "V-03, VR-04, VR-101, VR-102",
     image: standard,
     single: "1,000–1,800",
     double: "1,500–2,200",
@@ -96,7 +94,6 @@ export const rooms: Room[] = [
   },
   {
     name: "Premium Room",
-    numbers: "206, 208, 209",
     image: deluxe,
     single: "1,800",
     double: "2,200",
@@ -105,7 +102,6 @@ export const rooms: Room[] = [
   },
   {
     name: "Cottage Room",
-    numbers: "C-01, C-02",
     image: cottage,
     double: "2,400",
     category: "Cottages",
@@ -113,7 +109,6 @@ export const rooms: Room[] = [
   },
   {
     name: "Deluxe Room",
-    numbers: "201, 202, 301, 302",
     image: deluxe,
     single: "2,400",
     double: "2,600",
@@ -122,7 +117,6 @@ export const rooms: Room[] = [
   },
   {
     name: "Super Deluxe Room",
-    numbers: "203, 204, 303, 304",
     image: superDeluxe,
     single: "3,000",
     double: "3,200",
@@ -131,7 +125,6 @@ export const rooms: Room[] = [
   },
   {
     name: "Suite Room",
-    numbers: "306",
     image: suite,
     double: "4,200",
     extra: "800",
@@ -139,7 +132,6 @@ export const rooms: Room[] = [
   },
   {
     name: "Family Room",
-    numbers: "210 (also listed as 206 on the room page; confirm with reception)",
     image: family,
     single: "6,000",
     double: "6,300",
