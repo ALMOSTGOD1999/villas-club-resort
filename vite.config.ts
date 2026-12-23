@@ -11,5 +11,15 @@ export default defineConfig({
     // Redirect TanStack Start's bundled server entry to src/server.ts (our SSR error wrapper).
     // nitro/vite builds from this
     server: { entry: "server" },
+    // This project lives in a folder whose path contains an apostrophe (villa's club).
+    // The router code-splitter emits import('...villa's club/...?tsr-split=...') — a
+    // syntax error — so route-level code splitting cannot work here. Empty groupings
+    // keep every route as a plain module (no split imports), which fixes dev and local
+    // builds without changing runtime behavior.
+    router: {
+      codeSplittingOptions: {
+        defaultBehavior: [],
+      },
+    },
   },
 });
