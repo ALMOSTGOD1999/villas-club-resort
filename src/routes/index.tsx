@@ -165,6 +165,46 @@ function Index() {
           Enquire for a stay <ArrowRight />
         </Button>
       </form>
+      <section className="pickup-band">
+        <div className="site-container">
+          <h2>Complementary pick up and drop</h2>
+          <p className="pickup-note">
+            * Pick up and drop is available from Berhampore Court station, Khagraghat Road Station
+            and Mohona Busstand
+          </p>
+        </div>
+        <div className="pickup-road" aria-hidden="true">
+          <span className="pickup-car">
+            <svg viewBox="0 0 160 60">
+              <rect x="8" y="30" width="144" height="16" rx="7" fill="var(--primary)" />
+              <path d="M48 30 L62 14 H104 L118 30 Z" fill="var(--primary)" />
+              <path d="M55 29 L66 17 H81 V29 Z" fill="var(--background)" opacity="0.92" />
+              <path d="M85 17 H101 L112 29 H85 Z" fill="var(--background)" opacity="0.92" />
+              <rect x="146" y="33" width="6" height="6" rx="2" fill="var(--background)" />
+              <g className="car-wheel">
+                <circle cx="44" cy="46" r="12" fill="var(--accent-foreground)" />
+                <path
+                  d="M44 34 V58 M32 46 H56"
+                  stroke="var(--background)"
+                  strokeWidth="2"
+                  fill="none"
+                />
+                <circle cx="44" cy="46" r="4.5" fill="var(--background)" />
+              </g>
+              <g className="car-wheel">
+                <circle cx="118" cy="46" r="12" fill="var(--accent-foreground)" />
+                <path
+                  d="M118 34 V58 M106 46 H130"
+                  stroke="var(--background)"
+                  strokeWidth="2"
+                  fill="none"
+                />
+                <circle cx="118" cy="46" r="4.5" fill="var(--background)" />
+              </g>
+            </svg>
+          </span>
+        </div>
+      </section>
       <section className="section">
         <div className="site-container intro-grid">
           <div>

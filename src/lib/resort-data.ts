@@ -38,7 +38,7 @@ import galleryResort from "@/assets/gallery-resort.jpg";
 import galleryOffice from "@/assets/gallery-office.jpg";
 import galleryPoolA from "@/assets/gallery-pool-a.jpg";
 import galleryPoolB from "@/assets/gallery-pool-b.jpg";
-import galleryVojan from "@/assets/gallery-vojan.jpg";
+import galleryVojan from "@/assets/restaurant.jpg";
 import corporateHall from "@/assets/corporate-hall.jpg";
 import corporateMilan from "@/assets/corporate-milan.jpg";
 import cafeSide from "@/assets/source-25.jpg";
