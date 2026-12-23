@@ -74,18 +74,22 @@ export function RoomCard({ room, full = false }: { room: Room; full?: boolean })
         <p className="room-detail">Air-conditioned · Check-in 12 PM · Check-out 10 AM</p>
         {full && (
           <>
-            <p className="room-detail">
-              {room.single && <>Single: ₹{room.single} · </>}Double: ₹{room.double}
-              {room.extra && <> · Extra person: ₹{room.extra}</>}
-            </p>
+            {room.perHead ? (
+              <p className="room-detail">Starts from ₹{room.perHead} per head</p>
+            ) : (
+              <p className="room-detail">
+                {room.single && <>Single: ₹{room.single} · </>}Double: ₹{room.double}
+                {room.extra && <> · Extra person: ₹{room.extra}</>}
+              </p>
+            )}
             {room.note && <p className="room-detail mt-2">{room.note}</p>}
           </>
         )}
         <div className="room-price">
           <div>
             <small>From </small>
-            <strong>₹{room.single || room.double}</strong>
-            <small> / night</small>
+            <strong>₹{room.perHead || room.single || room.double}</strong>
+            <small> {room.perHead ? "/ head" : "/ night"}</small>
           </div>
           <Button
             variant="ghost"

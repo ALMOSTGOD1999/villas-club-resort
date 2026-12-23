@@ -7,6 +7,7 @@ import deluxe from "@/assets/deluxe.jpg";
 import superDeluxe from "@/assets/super-deluxe.jpg";
 import suite from "@/assets/suite.jpg";
 import family from "@/assets/family.jpg";
+import quad from "@/assets/Quad.jpeg";
 import cafe from "@/assets/cafe.jpg";
 import dining from "@/assets/dining.jpg";
 import corporate from "@/assets/corporate.jpg";
@@ -79,10 +80,11 @@ export type Room = {
   name: string;
   image: string;
   single?: string;
-  double: string;
+  double?: string;
   extra?: string;
   category: string;
   note?: string;
+  perHead?: string;
 };
 export const rooms: Room[] = [
   {
@@ -137,6 +139,12 @@ export const rooms: Room[] = [
     double: "6,300",
     extra: "500",
     category: "Suites & Family",
+  },
+  {
+    name: "Quad Room",
+    image: quad,
+    perHead: "1,000",
+    category: "Rooms",
   },
 ];
 export const deluxeUnits = [
